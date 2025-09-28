@@ -1,0 +1,127 @@
+.invitation-container {
+  margin-top: 5rem;
+  padding-bottom:5rem;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  justify-content: center; 
+}
+
+.invitation-container img {
+  width: 35vw;
+  height: 65vh;
+  border-radius: 20px;
+}
+
+.invitation-form {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  width: 35vw;
+  margin-top:3rem;
+  text-align: end;
+  border-radius: 20px;
+  padding-right: 5rem;
+  background: linear-gradient(135deg, #0ABAB5, #56DFCF, #ADEED9, #DDF4E7); 
+  animation: fadeInScale 0.8s ease forwards;
+  opacity: 0;
+  transform: scale(0.5);
+}
+@keyframes fadeInScale {
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.invitation-form h2 {
+  color: #096B68;
+  text-align: center;
+}
+
+.invitation-form h3 {
+  color:#A02334;
+  
+}
+
+.invitation-form button {
+  width: 30%;
+  padding: 1rem;
+  margin: 5rem auto;
+  display: block;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  color: white;
+  font-size: 1.7rem;
+  font-weight: 600;
+  background-color:#59AC77;
+  transition: background-color 1s ease;
+  box-shadow: 0px 0px 10px #59AC77;
+}
+
+.invitation-form button:hover {
+  background-color: #B4E50D;
+  box-shadow: 0px 0px 10px #59AC77;
+}
+
+.invitation-form input[type="text"],
+.invitation-form input[type="number"],
+.invitation-form textarea {
+  direction: rtl;
+  display: block;
+  margin-bottom:2rem;
+  width: 20vw;
+  font-size: 1.5rem;
+  padding: 1rem 1rem;
+  border-radius: 8px;
+  border: 3px solid #A1EEBD;
+  transition: border-color 0.3s ease;
+  resize: vertical;
+  font-family: inherit;
+}
+
+.invitation-form input[type="text"]:focus,
+.invitation-form input[type="number"]:focus,
+.invitation-form textarea:focus {
+  border-color: #6DE1D2;
+  outline: none;
+  box-shadow: 0 0 8px rgba(255,111,97,0.4);
+}
+
+.invitation-form textarea {
+  min-height: 70px;
+}
+
+.form-isComming {
+  margin-bottom:2rem;
+}
+
+@media (width < 850px) {
+  .invitation-container img {
+    min-width: 400px;
+    min-height: 500px;
+  }
+
+  .invitation-form { 
+    min-width: 400px;
+    min-height: 500px;
+  }
+
+  .invitation-form input[type="text"],
+  .invitation-form input[type="number"],
+  .invitation-form textarea {
+    width: 35vw;
+  }
+}
+
+@media (width < 550px) {
+  .invitation-container img {
+    min-width: 300px;
+    min-height: 400px;
+  }
+  .invitation-form {  
+    min-width: 300px;
+    min-height: 400px;
+  }
+}
