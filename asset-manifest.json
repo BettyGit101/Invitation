@@ -1,0 +1,14 @@
+{
+  "files": {
+    "main.css": "/Invitation/static/css/main.f7aa27ac.css",
+    "main.js": "/Invitation/static/js/main.705df44f.js",
+    "static/media/invitation.jpg": "/Invitation/static/media/invitation.9f681a1f3aed238f7557.jpg",
+    "index.html": "/Invitation/index.html",
+    "main.f7aa27ac.css.map": "/Invitation/static/css/main.f7aa27ac.css.map",
+    "main.705df44f.js.map": "/Invitation/static/js/main.705df44f.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.f7aa27ac.css",
+    "static/js/main.705df44f.js"
+  ]
+}
